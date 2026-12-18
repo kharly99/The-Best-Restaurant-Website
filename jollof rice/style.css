@@ -12,6 +12,16 @@ body {
   background-color: #fff8f0;
   color: #b46a6a;
 }
+/* article {
+ position: relative;
+}
+article::after{
+  content: ""; 
+  position: absolute;
+  inset: 0;
+  background-color: #333;
+} */
+
 
 img {
   max-width: 100%;
